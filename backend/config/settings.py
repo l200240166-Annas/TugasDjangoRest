@@ -143,8 +143,8 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
+STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
-STATIC_URL = 'static/'
 MEDIA_URL = "/media/"
 MEDIA_ROOT = BASE_DIR / "media"
 
@@ -197,7 +197,8 @@ AUTH_USER_MODEL = "accounts.User"
 
 
 CORS_ALLOWED_ORIGINS = [
+    "http://localhost:3000",
     "http://localhost:3001",
     "http://127.0.0.1:3000",
-    "https://tugas-django-rest.vercel.app/",
+    "https://tugas-django-rest.vercel.app",
 ]
