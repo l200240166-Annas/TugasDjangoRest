@@ -1,0 +1,417 @@
+[
+{
+  "model": "profil.profilsekolah",
+  "pk": 9001,
+  "fields": {
+    "nama_sekolah": "SD MUHAMMADIYAH PROGRAM UNGGULAN GEDONGAN COLOMADU",
+    "deskripsi": "SD Muhammadiyah Program Unggulan Gedongan-Colomadu merupakan satuan pendidikan dasar berbasis nilai-nilai Muhammadiyah yang berlokasi di Gedongan, Kecamatan Colomadu, Kabupaten Karanganyar. Sekolah ini mengusung semangat \"Mencetak Generasi Ulul Albab\" serta memanfaatkan sumber belajar berwawasan global (tercantum sebagai Proud Users of National Geographic Learning pada publikasi resminya).",
+    "visi": "Membentuk generasi ulil albab, berakhlak mulia, kreatif dan mandiri",
+    "misi": "1. Menanamkan pemahaman aqidah, pembiasaan ibadah, dan akhlakul karimah\r\n2. Melaksanakan pembelajaran dengan pendekatan saintifik dan PAKEM\r\n3. Melaksanakan pembelajaran sesuai dengan tingkat perkembangan peserta didik.\r\n4. Menyelenggarakan kegiatan yang berwawasan nilai religious dengan budaya sapa salam, sholat berjamaah, pesantren kilat, dan peringatan hari-hari besar agama.\r\n5. Melaksanakan pembelajaran di luar kelas (outing kelas) dalam rangka menumbuhkan kepekaan sosial dan rasa peduli lingkungan sebagai dasar rasa cinta tanah air dan bangsa.\r\n6. Memberikan bimbingan untuk meningkatkan Kecerdasan Spiritual (SQ), Kecerdasan Emosional (EQ), dan Kecerdasan Inteligensi (IQ).\r\n7. Melaksanakan pembelajaran TI dan SBK untuk pembentukan siswa kreatif.\r\n8. Melaksanakan program pengembangan diri, pembiasaan dan keteladanan melalui penanaman budaya siswa hidup sehat, tertib, disiplin dan berperilaku santun dalam ucapan dan tindakan.\r\n9. Melaksanakan pembelajaran oleh rasa, seni budaya sesuai kepribadian siswa.\r\n10. Memberi bimbingan khusus pada siswa yang mengalami kesulitan belajar, serta siswa yang berprestasi untuk mempersiapkan siswa dalam ajang kompetensi.",
+    "alamat": "Kompleks Masjid Sabilul Huda RT 03/RW 05, Gedongan, Colomadu Karanganyar, Jawa Tengah Indonesia",
+    "email": "mpugedongan@gmail.com",
+    "telepon": "081259933113",
+    "logo": "profil/logo/Gemini_Generated_Image_44b01616c4d707a3.jpeg",
+    "background_hero": "profil/background-hero/Gemini_Generated_Image_44b01616c4d707a3.jpeg",
+    "updated_at": "2026-12-20T12:45:15.829Z"
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9001,
+  "fields": {
+    "nama": "Sariyanti, S. Pd., Gr",
+    "jabatan": "Kepala Sekolah",
+    "mata_pelajaran": "",
+    "deskripsi": "Memimpin dan mengembangkan kualitas pendidikan serta membangun lingkungan sekolah yang disiplin dan berprestasi.",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_154802.png",
+    "urutan": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9002,
+  "fields": {
+    "nama": "Mukowim, S. Pd. I., M.Pd., Gr.",
+    "jabatan": "Kepala biro Keagamaan dan AIK",
+    "mata_pelajaran": "",
+    "deskripsi": "Mengoordinasikan pembinaan keagamaan dan nilai AIK di SD MPU Gedongan Colomadu serta menanamkan karakter islami siswa.",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_155000.png",
+    "urutan": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9003,
+  "fields": {
+    "nama": "Tri Mulyani, S. Pd., Gr.",
+    "jabatan": "Guru Mapel & Staff perpustakaan",
+    "mata_pelajaran": "",
+    "deskripsi": "Membimbing siswa dalam meningkatkan kemampuan membaca, menulis, dan berkomunikasi.",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_155148.png",
+    "urutan": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9004,
+  "fields": {
+    "nama": "Sayyid Lukman Taqiyuddin, S.Pd.",
+    "jabatan": "Guru mapel & Co Lazismu",
+    "mata_pelajaran": "",
+    "deskripsi": "Mengampu pembelajaran mata pelajaran sekaligus mendukung pengelolaan program sosial dan penghimpunan zakat/infak sekolah bersama Lazismu.",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_160807.png",
+    "urutan": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9005,
+  "fields": {
+    "nama": "Nurul Istiqomah,S.Akun",
+    "jabatan": "Bendahara sekolah",
+    "mata_pelajaran": "",
+    "deskripsi": "Mengelola administrasi keuangan, pencatatan anggaran, dan pelaporan dana sekolah secara tertib dan transparan.",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_160918.png",
+    "urutan": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9006,
+  "fields": {
+    "nama": "Wahyu Mufidatul K, S. Pd,Gr",
+    "jabatan": "Waka Kesiswaan",
+    "mata_pelajaran": "",
+    "deskripsi": "Membina kedisiplinan, pengembangan karakter, serta kegiatan organisasi dan kemahasiswaan/kesiswaan sekolah.",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_155542.png",
+    "urutan": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.guru",
+  "pk": 9007,
+  "fields": {
+    "nama": "Andrevian Ariwibowo, S. Pd,Gr",
+    "jabatan": "Wali kelas 4B & Operator Sekolah",
+    "mata_pelajaran": "",
+    "deskripsi": "Wali kelas 4B & Operator Sekolah",
+    "foto": "pengurus/guru/Screenshot_2026-12-27_155724.png",
+    "urutan": 7,
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.fasilitas",
+  "pk": 9001,
+  "fields": {
+    "nama": "Perpustakaan Sekolah",
+    "deskripsi": "Perpustakaan dengan koleksi buku pelajaran, ensiklopedia, novel, dan berbagai sumber literasi untuk mendukung kegiatan belajar.",
+    "foto": "pengurus/fasilitas/Screenshot_2026-12-27_161253.png",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.fasilitas",
+  "pk": 9002,
+  "fields": {
+    "nama": "Laboratorium Komputer",
+    "deskripsi": "Laboratorium komputer dilengkapi perangkat komputer untuk kegiatan pembelajaran teknologi informasi dan praktik komputer.",
+    "foto": "pengurus/fasilitas/Screenshot_2026-12-27_161649.png",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.fasilitas",
+  "pk": 9003,
+  "fields": {
+    "nama": "Kantor Guru",
+    "deskripsi": "Ruang para Guru dan staff pada SD MPU Gedongan Colomadu",
+    "foto": "pengurus/fasilitas/Screenshot_2026-12-27_161411.png",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.fasilitas",
+  "pk": 9004,
+  "fields": {
+    "nama": "Lapangan Olahraga",
+    "deskripsi": "Area olahraga yang digunakan untuk kegiatan olahraga, upacara, dan berbagai kegiatan sekolah.",
+    "foto": "pengurus/fasilitas/Screenshot_2026-12-27_161538.png",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.fasilitas",
+  "pk": 9005,
+  "fields": {
+    "nama": "Ruang Kelas",
+    "deskripsi": "Ruang pembelajaran kelas yang digunakan untuk kegiatan belajar sehari hari, presentasi dan pembelajaran berbasis teknologi.",
+    "foto": "pengurus/fasilitas/Screenshot_2026-12-27_161123.png",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.ekstrakurikuler",
+  "pk": 9001,
+  "fields": {
+    "nama": "Olympiade Matematika Sains",
+    "deskripsi": "Kegiatan kepramukaan untuk membentuk karakter mandiri, disiplin, tanggung jawab, dan kerja sama.",
+    "pembina": "Budi Santoso, S.Pd.",
+    "jadwal": "Jumat, 15.00 - 16.30",
+    "foto": "",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.ekstrakurikuler",
+  "pk": 9002,
+  "fields": {
+    "nama": "Kaligrafi",
+    "deskripsi": "Ekstrakurikuler yang melatih kedisiplinan, kepemimpinan, kekompakan, dan keterampilan baris-berbaris.",
+    "pembina": "Ahmad Fauzi, S.Pd.",
+    "jadwal": "Selasa, 15.00 - 16.30",
+    "foto": "",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.ekstrakurikuler",
+  "pk": 9003,
+  "fields": {
+    "nama": "HIZBUL WATHAN",
+    "deskripsi": "Sebagai Pembina Upacara adalah Ramanda Mukowim, S.Pd.I sekaligus sebagai Kepala Sekolah SD MPU Gedongan Colomadu. Dalam amanatnya beliau menyampaikan 3 hal berkenaan dengan Persahad ini diharapkan agar anak-anak kelak menjadi Penerus Bangsa yang memiliki cita-cita yang besar, sebagai pandu HW agar mengamalkan perkataan dalam Mars HW “Sedikit bicara banyak bekerja” yang dapat diaplikasikan ke dalam kehidupan sehari-hari misalnya ketika menghadapi kesulitan agar tidak mudah mengeluh tapi memikirkan bagaimana jalan keluar, dan isi amanat terakhir dari beliau yaitu hidup berkemah itu melatih jiwa untuk berlaku itsar artinya hendaknya mengedepan kepentingan orang lain diatas kepentingan pribadi, pungkasnya.",
+    "pembina": "Ramanda Mukowim, S.Pd.I",
+    "jadwal": "Jumat, 13.00-14.00",
+    "foto": "pengurus/ekstrakurikuler/Screenshot_2026-12-20_191130.png",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.ekstrakurikuler",
+  "pk": 9004,
+  "fields": {
+    "nama": "Tapak Suci (TS)",
+    "deskripsi": "Kegiatan sosial dan kemanusiaan yang mengajarkan kepedulian, kerja sama, dan pengetahuan pertolongan pertama.",
+    "pembina": "Dewi Anggraini, S.Pd.",
+    "jadwal": "Kamis, 15.00 - 16.30",
+    "foto": "",
+    "is_active": true
+  }
+},
+{
+  "model": "pengurus.ekstrakurikuler",
+  "pk": 9005,
+  "fields": {
+    "nama": "Seni lukis",
+    "deskripsi": "Kegiatan untuk mengembangkan kreativitas, penelitian sederhana, kemampuan berpikir kritis, dan inovasi siswa.",
+    "pembina": "Siti Rahmawati, S.Pd.",
+    "jadwal": "Sabtu, 09.00 - 10.30",
+    "foto": "",
+    "is_active": true
+  }
+},
+{
+  "model": "kontak.pesankontak",
+  "pk": 9001,
+  "fields": {
+    "nama": "Andi Pratama",
+    "email": "andi@example.com",
+    "subjek": "Informasi Pendaftaran",
+    "pesan": "Saya ingin mengetahui informasi mengenai persyaratan dan jadwal penerimaan peserta didik baru di SMA Harapan Bangsa.",
+    "status": "BARU",
+    "created_at": "2026-12-01T09:00:00Z"
+  }
+},
+{
+  "model": "kontak.pesankontak",
+  "pk": 9002,
+  "fields": {
+    "nama": "Rina Amelia",
+    "email": "rina@example.com",
+    "subjek": "Informasi Ekstrakurikuler",
+    "pesan": "Apakah siswa baru diperbolehkan mengikuti lebih dari satu kegiatan ekstrakurikuler? Mohon informasi lebih lanjut.",
+    "status": "DIBACA",
+    "created_at": "2026-12-02T09:00:00Z"
+  }
+},
+{
+  "model": "kontak.pesankontak",
+  "pk": 9003,
+  "fields": {
+    "nama": "Dimas Saputra",
+    "email": "dimas@example.com",
+    "subjek": "Kunjungan Sekolah",
+    "pesan": "Kami ingin menanyakan apakah sekolah menerima kunjungan dari siswa sekolah lain untuk kegiatan studi banding.",
+    "status": "BARU",
+    "created_at": "2026-12-03T09:00:00Z"
+  }
+},
+{
+  "model": "kontak.pesankontak",
+  "pk": 9004,
+  "fields": {
+    "nama": "Nadia Putri",
+    "email": "nadia@example.com",
+    "subjek": "Informasi Fasilitas",
+    "pesan": "Saya ingin mengetahui fasilitas laboratorium dan perpustakaan yang tersedia di sekolah.",
+    "status": "DIBALAS",
+    "created_at": "2026-12-04T09:00:00Z"
+  }
+},
+{
+  "model": "kontak.pesankontak",
+  "pk": 9005,
+  "fields": {
+    "nama": "Fajar Ramadhan",
+    "email": "fajar@example.com",
+    "subjek": "Kerja Sama Kegiatan",
+    "pesan": "Kami ingin menanyakan kemungkinan mengadakan kegiatan bersama dengan organisasi siswa di SMA Harapan Bangsa.",
+    "status": "BARU",
+    "created_at": "2026-12-05T09:00:00Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9001,
+  "fields": {
+    "judul": "APRESIASI PENULIS CILIK 2026 : LANGKAH MEWUJUDKAN ASAH, ASIH, ASUH DALAM PEMBELAJARAN DI SD MPU COLOMADU",
+    "slug": "Apresiasi-Penulis-Cilik",
+    "ringkasan": "Peringatan Hari Pendidikan Nasional (Hardiknas) 2026 menjadi momentum penting untuk meneguhkan komitmen bersama dalam memajukan dunia pendidikan di Indonesia. Melansir dari Pedoman Peringatan Hari Pendidikan Nasional 2026, tema Hari Pendidikan Nasional 2026 yang ditetapkan pemerintah adalah “Menguatkan Partisipasi Semesta Mewujudkan Pendidikan Bermutu untuk Semua.” Makna “partisipasi semesta” menunjukkan pentingnya kolaborasi antara pemerintah, pendidik, peserta didik, orang tua, serta masyaraka",
+    "konten": "Selaras dengan hal tersebut, SD MPU Colomadu menyelenggarakan beberapa kegiatan yang melibatkan seluruh warga sekolah untuk menyemarakkan peringatan Hardiknas 2026. Kegiatan pertama adalah upacara bendera dilaksanakan pada hari Sabtu, 2 Mei 2026 di halaman SD MPU Colomadu. Pada kegiatan ini para guru mengenakan baju tradisional dan siswa mengenakan baju batik guna mengenalkan ragam baju adat kepada para siswa. Bertindak sebagai Pembina upacara adalah Ustadz Mukowim, S.Pd.I, M.Pd selaku kepala sekolah. Pada kesempatan tersebut, beliau memberikan amanat kepada seluruh peserta upacara tentang filosofi pendidikan dari Ki Hajar Dewantara yakni “Asah, Asih, Asuh”. Merenungi pesan mendalam ini memberikan wawasan tentang esensi pendidikan yang tidak hanya mengajarkan ilmu pengetahuan, tetapi juga membentuk karakter dan kasih sayang pada peserta didik.\r\n\r\nAspek asah mengarahkan pada pengembangan ilmu pengetahuan dan wawasan intelektual juga pembentukan pemikiran kritis dan kemandirian. Aspek asih mengarahkan perhatian pada unsur kasih sayang, simpati, dan empati dalam proses pembelajaran. Aspek asuh berkaitan dengan pembinaan dan pembimbingan individual. Dalam proses ini, diperlukan ketelatenan, kesabaran, dan perhatian terhadap perbedaan individual.\r\n\r\nMasih dalam rangkaian kegiatan Peringatan Hardiknas, pada hari Selasa, 5 Mei 2026  SD MPU Colomadu memberikan apresiasi untuk para siswa yang telah berhasil menuliskan sebuah karya berupa sebuah buku Antologi Cerita Pendek. Karya berjudul “Sahabat Istimewa” ditulis oleh Hanum dan Hanan (kelas 6B); Ammara dan Ulya (kelas 6C); Shelony (kelas 4B), Khadijah, Anin, Adiba, Adzkia, Qia (kelas 4A); Mikailo, Alkindi, Zafir, Sakha (kelas 5A); Aqilla, Jasmine, Hanin (kelas 5B); Faris (kelas 5C).\r\n\r\nLahirnya karya siswa tersebut bisa dikatakan sebagai salah satu wujud dari prinsip asah, asih, dan asuh yang sudah dilakukan dalam pembelajaran siswa, terutama dalam pelajaran Bahasa Indonesia. Kegiatan menulis karya sangat berguna untuk mengasah bakat siswa dalam menuangkan ide-ide ke dalam bentuk tulisan. Melalui karya ini siswa juga belajar rasa peka terhadap lingkungan sosial di sekitarnya. Karya ini juga melibatkan pengasuhan guru sebagai pembimbing dan juga pengarah bagi para siswa. Kesabaran, ketelatenan, dan perhatian yang dicurahkan oleh para siswa dan guru pembimbing dapat kita lihat dalam tulisan pada buku tersebut.\r\n\r\nUstadzah Tri Mulyani, S.Pd selaku Koordinator Perpustakaan memberikan apresiasi kepada para penulis cilik tersebut dan juga motivasi untuk para siswa yang lain untuk mengikuti jejak temannya menghasilkan karya. Pada kesempatan tersebut, beliau juga mengajak seluruh warga sekolah untuk menghasilkan karya karena setiap orang pasti bisa jika ada kemauan.",
+    "thumbnail": "berita/thumbnail/Screenshot_2026-12-20_190748_0AJK9FW.png",
+    "kategori": "Kegiatan Sekolah",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2026-05-02T08:00:00Z",
+    "created_at": "2026-12-01T08:00:00Z",
+    "updated_at": "2026-12-20T12:09:04.609Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9002,
+  "fields": {
+    "judul": "Semarak Milad ke-21 SD Muhammadiyah Program Unggulan Colomadu “Satu Hati, Satu Visi Bersama Meraih Mimpi”",
+    "slug": "Semarak-Milad",
+    "ringkasan": "Dalam rangka memperingati Milad ke-21 SD Muhammadiyah Program Unggulan Colomadu, berbagai kegiatan meriah dan penuh makna diselenggarakan untuk seluruh warga sekolah, orang tua, serta masyarakat sekitar. Mengusung tema “Satu Hati, Satu Visi Bersama Meraih Mimpi”, rangkaian acara ini menjadi momentum istimewa untuk mempererat kebersamaan, menumbuhkan kepedulian sosial, serta memperkuat semangat dalam meraih prestasi.",
+    "konten": "Pada hari Jumat, 24 April 2026, kegiatan diawali dengan bakti sosial dan jalan sehat. Bakti sosial diwujudkan dalam bentuk pembagian sayuran kepada masyarakat di sekitar lingkungan sekolah. Kegiatan ini menjadi bentuk kepedulian sosial SD MPU Colomadu kepada warga sekitar sekaligus mengajarkan kepada siswa pentingnya berbagi dan menebarkan manfaat kepada sesama.\r\n\r\nSelain itu, jalan sehat juga dilaksanakan dengan penuh semangat dan antusias oleh siswa, guru, serta seluruh civitas sekolah. Suasana kebersamaan begitu terasa, menciptakan momen yang hangat dan menyenangkan dalam perayaan milad tahun ini.\r\n\r\nPuncak acara Semarak Milad ke-21 dilaksanakan pada Sabtu, 25 April 2026 dengan kegiatan Pengajian Akbar yang bertempat di Masjid Sabilul Huda. Pengajian ini mengangkat tema “Sinergi Membentuk Anak Shalih-Shalihah” yang ditujukan khusus untuk para orang tua sebagai bentuk penguatan peran keluarga dalam pendidikan anak.\r\n\r\nKajian ini disampaikan oleh Ustadz Dr. H. Kadarusman, M.Ag dari Dewan Kyai Assalam yang memberikan banyak inspirasi tentang pentingnya sinergi antara sekolah dan keluarga dalam membentuk generasi Islami yang berakhlak mulia.\r\n\r\nSebelum pengajian dimulai, acara diawali dengan sambutan dari beberapa tokoh penting, yaitu:\r\n\r\nUst. Mukowim, M.Pd selaku kepala sekolah SD MPU Colomadu\r\nIbu Arum Diyah, M.Pd selaku BPH\r\nBapak Seno Arianto, S.E selaku Ketua PCM Colomadu\r\nIbu Dwi Haryani, S.Farm., Apt. selaku Komite SD MPU Colomadu\r\nSementara itu, untuk siswa, kemeriahan Milad ke-21 juga diisi dengan kegiatan Pentas Seni yang dilaksanakan di Aula SD MPU Colomadu. Berbagai penampilan menarik dari ekstrakurikuler siswa turut memeriahkan acara, di antaranya fairy tale, tari kreasi, pidato, tari “Rukun Sama Teman”, panahan, serta berbagai penampilan kreatif lainnya yang menunjukkan bakat dan potensi luar biasa para siswa.\r\n\r\nTak hanya itu, area lapangan sekolah juga diramaikan dengan bazar UMKM yang menghadirkan berbagai produk menarik dari para pelaku usaha. Bazar ini menjadi daya tarik tersendiri bagi para pengunjung sekaligus mendukung pemberdayaan ekonomi masyarakat.\r\n\r\nSebagai bentuk apresiasi atas prestasi siswa, acara juga diisi dengan pengumuman dan pemberian penghargaan kepada siswa-siswi yang telah memenangkan berbagai lomba dan berhasil mengharumkan nama sekolah di berbagai bidang.\r\n\r\nSemarak Milad ke-21 SD Muhammadiyah Program Unggulan Colomadu bukan hanya menjadi perayaan ulang tahun sekolah, tetapi juga menjadi wujud nyata kebersamaan, pendidikan karakter, dan rasa syukur atas perjalanan panjang dalam mencetak generasi unggul, berprestasi, dan berakhlak mulia.\r\n\r\nSemarak Milad ke-21 SD Muhammadiyah Program Unggulan Colomadu ini juga terlaksana dengan baik berkat sinergi dan kerja sama yang erat bersama Komite Sekolah SD MPU Colomadu. Dukungan dari komite sekolah menjadi bagian penting dalam menyukseskan seluruh rangkaian acara, mulai dari persiapan, koordinasi, hingga pelaksanaan kegiatan. Kolaborasi antara pihak sekolah dan komite ini menjadi wujud nyata kebersamaan dalam membangun lingkungan pendidikan yang harmonis, serta mendukung tumbuh kembang siswa secara optimal baik dalam bidang akademik maupun karakter.\r\n\r\nDengan semangat “Satu Hati, Satu Visi Bersama Meraih Mimpi”, SD MPU Colomadu terus melangkah maju, menguatkan sinergi, dan menghadirkan pendidikan terbaik untuk masa depan generasi penerus bangsa.\r\n\r\nUcapan Terima Kasih Sponsorship\r\n\r\nKami mengucapkan terima kasih yang sebesar-besarnya kepada seluruh sponsor yang telah mendukung dan berpartisipasi dalam menyukseskan Semarak Milad ke-21 SD Muhammadiyah Program Unggulan Colomadu. Dukungan dan kontribusi yang diberikan menjadi bagian penting dalam kelancaran dan kemeriahan acara ini.\r\n\r\nTerima kasih kami sampaikan kepada:\r\n\r\n1.Bank Jateng Syariah Solo\r\n2.Bank Jateng Syariah UMS\r\n3.Pemotongan Ayam Putera Mandiri\r\n4.Air Minum AMANAH\r\n5.Zalfa Baby Spa\r\n6.Madu Nusantara\r\n7.BMT Surya Madani\r\n8.Glico Wings\r\n9.BINTARA (Spesialis Plafon dan Interior)\r\n10.BMT Madu Asri\r\n11.Fotocopy & Alat Tulis ZAHRA\r\n12.Be Bee Yam Yam (Baby and Kids Foods)\r\n13.Ary Collection\r\n14.Cimory\r\n\r\nSemoga segala bentuk dukungan dan kebaikan yang telah diberikan menjadi amal kebaikan serta membawa keberkahan bagi seluruh pihak. Terima kasih telah menjadi bagian dari perjalanan dan kebahagiaan Milad ke-21 SD MPU Colomadu.\r\n\r\nBeberapa dokumentasi kegiatan Semarak Milad ke-21 SD Muhammadiyah Program Unggulan Colomadu turut menjadi momen berharga yang mengabadikan kebersamaan, semangat, dan kebahagiaan seluruh warga sekolah.",
+    "thumbnail": "berita/thumbnail/Screenshot_2026-12-20_190209.png",
+    "kategori": "Milad",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2026-04-24T08:00:00Z",
+    "created_at": "2026-12-02T08:00:00Z",
+    "updated_at": "2026-12-20T12:02:24.672Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9003,
+  "fields": {
+    "judul": "SD MPU MENYELENGGARAKAN SHALAT ISTISQA",
+    "slug": "MENYELENGGARAKAN-SHALAT-ISTISQA",
+    "ringkasan": "Sudah lama tidak turun hujan. Cuaca menjadi menjadi panas. Banyak orang yang berharap turun hujan, karena sumber air mulai berkurang, bahkan ada daerah yang kekeringan dan kekurangan air. Dalam Islam, berharap turun hujan hanya kepada Allah. Maka, Rasulullah memberi teladan cara berharap hujan kepada Allah dengan cara berdoa dan melakukan shalat sunnah dalam rangka meminta hujan. Shalat ini disebut dengan shalat Istisqa’.",
+    "konten": "Pada hari Senin, 19 Oktober 2026, warga SD Muhammadiyah Program Unggulan mengadakan shalat Istisqa’ di lapangan sekolah. Guru, karyawan, dan semua murid dari kelas I sampai VI mengikuti shalat ini. Sajadah dan alas shalat digelar di lapangan. Semua tampak ceria. Ini adalah pengalaman pertama di sekolah mengikuti shalat Istisqa.\r\n\r\nPetugas Imam dan Khatib adalah Ustadz Khoirul Amri Al-Amin. Shalat Istisqa dikerjakan sebanyak dua rekat. Setelah shalat dilanjutkan dengan khutbah. Dalam khutbahnya, Ustadz Amri mengajak para jamaah untuk melakukan muhasabah dan bertaubat. Boleh jadi Allah menahan air hujan karena disebabkan oleh dosa manusia. Salah satunya Adalah dosa kecurangan.\r\n\r\n“Apapun musibah yang menimpa kalian adalah akibat dari perbuatan dosa kalian sendiri. Dan Allah memaafkan sebagian besar dari dosa-dosa kalian.” (QS. Asy-Syura[42]: 30)\r\n\r\nRasulullah pernah bersabda,\r\n\r\n“Ketika para pedagang gemar untuk mencurangi timbangan, pasti manusia akan ditimpa musim paceklik panjang, biaya hidup yang tinggi, dan kelaliman penguasa…”\r\n\r\nYang dapat melakukan kecurangan tidak hanya para pedagang. Bahkan sifat curang  juga berpotensi menjangkiti seluruh manusia biasa, apapun profesinya. Pejabat, rakyat biasa, pegawai, guru, siswa, orang tua, anak-anak, dan lain sebaginya.\r\n\r\nPejabat yang mengorupsi harta negara, berarti dia telah berbuat curang terhadap rakyatnya, sebab dia menghianati amanah yang dipercayakan kepadanya.\r\n\r\nRakyat yang tidak menaati aturan, baik dari pemerintah atau menasehati pemerintah dengan cara anarkis, berarti rakyat telah berbuat curang kepada pemerintah, sebab dia melanggar rambu-rambu yang telah digariskan Al-Qur‟an dan hadits Nabi Shallallahu „Alaihi wa Sallam.\r\n\r\nPegawai yang telat masuk kerja atau pulang sebelum waktunya tanpa alasan syar‟i,  dia telah berbuat curang terhadap instansi pekerjaannya, sebab dia tidak menunaikan kewajibannya secara sempurna. Namun, setiap awal bulan, dia mengambil hak gajinya secara sempurna.\r\n\r\nGuru yang tidak menjadi sosok yang bisa digugu dan ditiru, dia telah berbuat curang\r\n\r\nkepada para muridnya, sebab dia menghianati amanah sebagai pendidik yang seharusnya memberi suri teladan yang baik kepada siswa-siswi.\r\n\r\nMurid yang tidak menghormati gurunya, dia telah berbuat curang kepada Sang Guru, sebab tidak mengindahkan petuah Nabi Shallallahu „Alaihi wa Sallam yang mengajarkan agar menghormati orang yang lebih tua dan membalas jasa baik orang lain.\r\n\r\nOrang tua yang tidak pernah memperhatikan pendidikan agama anaknya dan membiarkan mereka berbuat maksiat sekehendaknya, dia telah berbuat curang, sebab dia mengkhianati Amanah yang Allah bebankan kepadanya.\r\n\r\nSemoga semua warga Indonesia melakukan muhasabah, bertaubat, dan melakukan perbaikan diri masing-masing.\r\n\r\nDoa-doa berikut dapat kita panjatkan kepada Allah, baik di dalam shalat maupun di luar shalat.\r\n\r\nالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ. الرَّحْمَنِ الرَّحِيمِ .مَالِكِ يَوْمِ الدِّينِ. لاَ إِلَهَ إِلاَّ اللَّهُ. يَفْعَلُ مَا يُرِيدُ. اللَّهُمَّ أَنْتَ لاَ إِلَهَ إِلاَّ أَنْتَ. أَنْتَ الْغَنِيُّ وَنَحْنُ الْفُقَرَاءُ\r\n\r\nTidak ada sesembahan yang berhak disembah kecuali Dia. Dia melakukan apa saja yang dikehendaki. Ya Allah, Engkau adalah Allah, tidak ada sesembahan yang berhak disembah kecuali Engkau. Engkau Maha Kaya sementara kami semua fakir (sangat membutuhkan-Mu).\r\n\r\nإِنْزِلْ عَلَيْنَا الْغَيْثَ وَاجْعَلْ مَا أَنْزَلْتَ لَنَا قُوَّةً وَبَلاَغًا إِلَى حِينٍ\r\n\r\nYa Allah, turunkanlah hujan kepada kami dan jadikanlah apa yang telah Engkau turunkan sebagai kekuatan bagi kami, dan sebagai bekal di hari yang telah ditetapkan.\r\n\r\nاللَّهُمَّ اسْقِنَا.. اللَّهُمَّ اسْقِنَا.. اللَّهُمَّ اسْقِنَا\r\n\r\nYa Allah, turunkanlah hujan kepada kami, Ya Allah turunkanlah hujan kepada kami, Ya Allah turunkanlah hujan kepada kami.\r\n\r\nاللَّهُمَّ أَغِثْنَا.. اللَّهُمَّ أَغِثْنَا.. اللَّهُمَّ أَغِثْنَا\r\n\r\nYa Allah, turunkanlah hujan yang lebat kepada kami. Ya Allah, turunkanlah hujan yang lebat kepada kami. Ya Allah, turunkanlah hujan yang lebat kepada kami.\r\n\r\nاللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا مَرِيعًا نَافِعًا غَيْرَ ضَارٍّ عَاجِلاً غَيْرَ آجِلٍ\r\n\r\nYa Allah, turunkanlah kepada kami hujan yang lebat, yang bermanfaat serta tidak membahayakan. Hujan yang datang dengan segera dan tidak tertunda.\r\n\r\nاللَّهُمَّ اسْقِ عِبَادَكَ وَبَهَائِمَكَ وَانْشُرْ رَحْمَتَكَ وَأَحْيِ بَلَدَكَ الْمَيِّتَ\r\n\r\nYa Allah turunkanlah hujan kepada hambaMu, serta hewan-hewan ternak. Terbarkanlah\r\n\r\nrahmatMu, hidupkanlah wilayah-wilayah yang mati.\r\n\r\nSemoga Allah bersegera menurunkan Rahmat-Nya dalam bentuk hujan yang membawa manfaat dan berkah.Amin",
+    "thumbnail": "berita/thumbnail/Screenshot_2026-12-20_185255.png",
+    "kategori": "Sekolah",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2026-10-19T08:00:00Z",
+    "created_at": "2026-12-03T08:00:00Z",
+    "updated_at": "2026-12-20T11:54:37.540Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9004,
+  "fields": {
+    "judul": "Anak-Anak Hebat SD MPU Colomadu Raih Prestasi Gemilang dalam Kejuaraan Pencak Silat Colomadu Championship 2025",
+    "slug": "Lomba-Pencak-Silat",
+    "ringkasan": "Colomadu, 26–27 Juli 2025 — SD MPU Colomadu kembali menorehkan prestasi membanggakan dalam ajang Kejuaraan Pencak Silat Colomadu Championship 2025 dan Piala Camat Colomadu yang digelar di GOR Desa Bolon, Colomadu, Karanganyar. Acara ini diselenggarakan oleh Tunas Muda Cup Event Organizer dan diikuti oleh berbagai peserta dari kategori usia dini hingga dewasa.",
+    "konten": "Dengan semangat sportivitas dan latihan yang konsisten, para pesilat cilik dari SD MPU Colomadu berhasil menunjukkan performa luar biasa. Mereka tidak hanya tampil percaya diri, tetapi juga mampu meraih posisi juara dalam kategori yang mereka ikuti.\r\n\r\nBerikut adalah para juara dari SD MPU Colomadu yang berhasil mengharumkan nama sekolah:\r\n\r\n🥇 Kinanti – Juara 1 Seni Tunggal Tangan Kosong Usia Dini\r\n\r\n🥉 Alesha – Juara 3 Seni Tunggal Tangan Kosong Usia Dini\r\n\r\n🥉 Azzahra – Juara 3 Seni Tunggal Tangan Kosong Usia Dini\r\n\r\n🥉 Ibra – Juara 3 Tanding Kelas B Usia Dini\r\n\r\n🥇 Syauqi Alkindy – Juara 1 Tanding Usia Dini\r\n\r\nKeberhasilan ini merupakan buah dari dedikasi para siswa, dukungan orang tua, serta bimbingan para pelatih dan guru pendamping. Tak hanya menjadi kebanggaan sekolah, prestasi ini juga menjadi inspirasi bagi seluruh siswa lainnya untuk terus mengembangkan potensi diri, baik dalam bidang olahraga maupun bidang lainnya.\r\n\r\nSemoga prestasi gemilang ini dapat menjadi motivasi untuk terus berlatih, menjunjung sportivitas, dan menanamkan semangat juang yang tinggi sejak dini.\r\n\r\nBarakallah untuk anak-anak hebat SD MPU Colomadu! Teruslah berprestasi dan membawa kebaikan untuk bangsa dan agama.",
+    "thumbnail": "berita/thumbnail/Screenshot_2026-12-20_184522_Ao3hJTD.png",
+    "kategori": "Lomba",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2025-07-26T08:00:00Z",
+    "created_at": "2026-12-04T08:00:00Z",
+    "updated_at": "2026-12-20T11:49:52.822Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9005,
+  "fields": {
+    "judul": "SD MPU Colomadu Raih Penghargaan Silver UNS Eco-Friendly School Award 2026",
+    "slug": "Penghargaan-Pentas-Seni",
+    "ringkasan": "Alhamdulillah, SD MPU Colomadu berhasil meraih penghargaan kategori Silver dalam ajang UNS Eco-Friendly School Award 2026. Penghargaan ini menjadi bentuk apresiasi atas upaya sekolah dalam membangun budaya ramah lingkungan serta menanamkan kepedulian terhadap lingkungan kepada seluruh warga sekolah.",
+    "konten": "Penghargaan tersebut diselenggarakan oleh Universitas Sebelas Maret (UNS) sebagai bagian dari komitmen kampus dalam mendukung pelestarian lingkungan. Pada tahun ketiga penyelenggaraannya, UNS Eco-Friendly School Award diikuti oleh 54 sekolah terpilih, termasuk 12 sekolah jenjang Sekolah Dasar (SD).\r\n\r\nPenilaian dalam ajang ini tidak hanya berfokus pada kondisi fisik lingkungan sekolah, tetapi juga pada perilaku ramah lingkungan yang dibiasakan oleh warga sekolah, khususnya siswa. Melalui program ini, sekolah diharapkan mampu membangun kebiasaan baik yang berkelanjutan dan menjadi bagian dari kehidupan sehari-hari.",
+    "thumbnail": "berita/thumbnail/Screenshot_2026-12-16_202241.png",
+    "kategori": "Pentas Seni",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2026-12-04T08:00:00Z",
+    "created_at": "2026-12-05T08:00:00Z",
+    "updated_at": "2026-12-16T13:25:39.120Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9006,
+  "fields": {
+    "judul": "JUARA 3 OLIMPIADE OLAHRAGA SISWA NASIONAL (O2SN) TINGKAT KABUPATEN KARANGANYAR TAHUN 2026",
+    "slug": "juara-3-olimpiade-olahraga-siswa-nasional-o2sn-tingkat-kabupaten-karanganyar-tahun-2026",
+    "ringkasan": "Nadhira Ramadhani F, siswi SD Muhammadiyah Program Unggulan Gedongan-Colomadu, meraih Juara 3 pada O2SN Tingkat Kabupaten Karanganyar Tahun 2026 untuk kategori 50 m gaya kupu-kupu dan 50 m gaya bebas putri.",
+    "konten": "Alhamdulillah, prestasi membanggakan kembali ditorehkan oleh peserta didik SD Muhammadiyah Program Unggulan Gedongan-Colomadu. Nadhira Ramadhani F berhasil meraih Juara 3 pada Olimpiade Olahraga Siswa Nasional (O2SN) Tingkat Kabupaten Karanganyar Tahun 2026 untuk kategori 50 m gaya kupu-kupu dan 50 m gaya bebas putri.   Capaian ini diharapkan menjadi pemantik semangat bagi seluruh siswa untuk terus berlatih, menjunjung tinggi sportivitas, serta mengharumkan nama sekolah di berbagai ajang kompetisi. Selamat dan sukses atas prestasinya.",
+    "thumbnail": "berita/thumbnail/WhatsApp_Image_2026-12-20_at_19.24.47.jpeg",
+    "kategori": "Lomba O2SN",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2026-12-11T08:00:00Z",
+    "created_at": "2026-12-20T12:30:10.112Z",
+    "updated_at": "2026-12-20T12:30:10.112Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 9007,
+  "fields": {
+    "judul": "Juara 3 Kategori Boulder SD/MI Putri POPDA Karanganyar Tahun 2026",
+    "slug": "juara-3-kategori-boulder-sdmi-putri-popda-karanganyar-tahun-2026",
+    "ringkasan": "Arsyila Naira Farahiya, siswi SD Muhammadiyah Program Unggulan Gedongan-Colomadu, meraih Juara 3 kategori Boulder SD/MI Putri pada POPDA Karanganyar Tahun 2026.",
+    "konten": "Alhamdulillah, selamat dan sukses kepada Arsyila Naira Farahiya, siswi SD Muhammadiyah Program Unggulan Gedongan-Colomadu, atas prestasinya meraih Juara 3 kategori Boulder SD/MI Putri pada ajang POPDA Karanganyar Tahun 2026 yang diselenggarakan di Karanganyar pada 8–9 Desember 2026.   Semoga capaian ini menginspirasi seluruh siswa untuk terus mengembangkan bakat, semangat juang, dan prestasi di bidang akademik maupun nonakademik.",
+    "thumbnail": "berita/thumbnail/WhatsApp_Image_2026-12-20_at_19.24.55.jpeg",
+    "kategori": "Lomba POPDA",
+    "penulis": 1,
+    "is_published": true,
+    "published_at": "2026-12-10T08:00:00Z",
+    "created_at": "2026-12-20T12:31:34.304Z",
+    "updated_at": "2026-12-20T12:31:34.304Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$tTxbzarohvzVWbGHQjvviE$9ny+Tb/8rxtufzJo2w/VbsVaMfCJxzMwFUDniJUGrs8=",
+    "last_login": "2026-12-27T08:40:43.411Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-11T13:02:30.908Z",
+    "role": "EDITOR",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
